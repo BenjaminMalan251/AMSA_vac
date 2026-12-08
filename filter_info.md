@@ -3,6 +3,8 @@
 Separates solids from liquids using high pressure.
 A slurry is pumped into the filter and then the liquid is 'pressed' out to make filter cakes.
 
+Useful [link](https://www.diemmefiltration.com/blog/filter-press-filtration-process-key-steps-explained/)
+
 Plates can be made from:
 1. Paper/filter cloth
 2. Recessed plated (stronger and used for fast, automated filters)
