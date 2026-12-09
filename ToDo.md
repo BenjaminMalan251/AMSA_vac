@@ -1,4 +1,7 @@
 # ToDo list for my project
 
 - [x] Get contact details of my mentor and supervisor.
-- [ ] Learn PLC basics 
+- [x] Learn PLC basics 
+- [ ] Figure out timers
+- [ ] Get sequence for filter press operation
+- [ ] Find the press' starting conditions from operator => note this down.
