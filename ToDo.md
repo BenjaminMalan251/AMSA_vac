@@ -6,3 +6,5 @@
 - [x] Get sequence for filter press operation
 - [x] Find the press' starting conditions from operator => note this down.
 - [ ] Can the pumps act independently?
+- [ ] Read and understand code used in cookie plant
+- [ ] Complete Alarm and Robot programs
