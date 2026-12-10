@@ -4,4 +4,5 @@
 - [x] Learn PLC basics 
 - [x] Figure out timers
 - [x] Get sequence for filter press operation
-- [ ] Find the press' starting conditions from operator => note this down.
+- [x] Find the press' starting conditions from operator => note this down.
+- [ ] Can the pumps act independently?
