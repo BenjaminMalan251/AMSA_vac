@@ -9,3 +9,4 @@
 - [ ] Read and understand code used in cookie plant
 - [x] Complete Alarm and Robot programs
 - [ ] Make own pseudo code for how the cookie plant must be operated.
+- [ ] Find out if there is a delay between stopping the pumps and disengaging the hydraulics.
