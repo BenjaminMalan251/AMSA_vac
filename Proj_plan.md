@@ -1,18 +1,9 @@
-| ID | Task | Optimistic (d) | Likely (d) | Pessimistic (d) | Expected (d) | Depends On |
-| :--- | :--- | :---: | :---: | :---: | :---: | :--- |
-| T1 | Scope & system design | 1 | 2 | 3 | 2.0 | — |
-| T2 | Data / environment setup | 1 | 2 | 4 | 2.2 | T1 |
-| T3 | Core implementation | 3 | 5 | 8 | 5.2 | T2 |
-| T4 | Verification & testing | 2 | 3 | 5 | 3.2 | T3 |
-| T5 | Final report & handoff | 1 | 2 | 3 | 2.0 | T4 |
+| ID | Task | Expected time | Depends On |
+| :--- | :---: | :---: | :--- |
+| T1 | Reading and understanding code | 2-3 days | - |
+| T2 | Setup Pseudo-code for cookie plant | 3-4 hours | - |
+| T3 | Investigate sensors and PLC board for cookie plant | 1-2 hours | - |
+| T4 | Verification & testing | 3.2 | T3 |
+| T5 | Final report & handoff | 2.0 | T4 |
 
-gantt
-    title Engineering Project Timeline
-    dateFormat YYYY-MM-DD
-    section Planning & Setup
-    Scope & system design     :t1, 2026-12-14, 2d
-    Data / environment setup  :t2, after t1, 3d
-    section Build & Verify
-    Core implementation       :t3, after t2, 5d
-    Verification & testing    :t4, after t3, 3d
-    Final report & handoff    :t5, after t4, 2d
+
