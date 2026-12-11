@@ -1,8 +1,8 @@
 | ID | Phase | Task | Est. Days | Depends On | Deliverable / Milestone |
 | :--- | :--- | :--- | :---: | :---: | :--- |
 | **T1** | Discovery | Investigate sensors, timings & PLC I/O board | 0.5 d | — | Understand timings and IO mapping |
-| **T2** | Design | Draft pseudo-code & state/sequence logic for cookie plant | 1.0 d | T1 | Make logic |
-| **T3** | Discovery | Read & understand existing codebase / templates | 2.0–3.0 d | — | Notes on existing routines |
+| **T2** | Design | Draft pseudo-code & state/sequence logic for cookie plant | 1.0 d | - | Make logic |
+| **T3** | Discovery | Read & understand existing codebase / templates | 2.0–3.0 d | T2 | Notes on existing routines |
 | **T4** | Build | Write PLC code (main sequence, timers, interlocks, alarms) | 3.0–4.0 d | T2, T3 | Compilable PLC program |
 | **T5** | Verify | Debug, simulate & test edge cases / fault recovery | 1.5–2.0 d | T4 | Verified logic & test log |
 | **T6** | Docs | Write technical report (architecture, I/O, test results) | 1.0–1.5 d | T5 | Final report document |
