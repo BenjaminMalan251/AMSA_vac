@@ -7,4 +7,5 @@
 - [x] Find the press' starting conditions from operator => note this down.
 - [ ] Can the pumps act independently?
 - [ ] Read and understand code used in cookie plant
-- [ ] Complete Alarm and Robot programs
+- [x] Complete Alarm and Robot programs
+- [ ] Make own pseudo code for how the cookie plant must be operated.
