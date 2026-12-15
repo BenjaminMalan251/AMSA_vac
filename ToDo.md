@@ -8,3 +8,8 @@
 - [ ] Need to automate starting and stopping pumps
 - [ ] Spend time in the plant finding all the inputs and outputs used in code
 - [ ] Note the I/O's you don't understand.
+
+
+
+GREEK for GEEKS
+https://speakaus.com/blog/how-to-learn-koine-biblical-greek-for-beginners
