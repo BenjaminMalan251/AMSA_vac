@@ -21,3 +21,5 @@ https://www.rockwellautomation.com/en-us/docs/studio-5000-view-designer/10-00/st
 
 ## Python
 https://github.com/ottowayi/pycomm3/blob/master/docs/usage/logixdriver.rst
+
+https://pypi.org/project/pycomm3/
