@@ -18,3 +18,6 @@ The tutorial can be found here: https://openautomationsoftware.com/docs/how-to/h
 https://www.rockwellautomation.com/en-us/docs/studio-5000-view-designer/10-00/studio-5000-view-designer-help-ditamap/-st5k--view-designer-help/log-data/add-a-data-log-to-a-project.html
 
 
+
+## Python
+https://github.com/ottowayi/pycomm3/blob/master/docs/usage/logixdriver.rst
