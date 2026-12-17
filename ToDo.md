@@ -8,6 +8,7 @@
 - [ ] Need to automate starting and stopping pumps
 - [ ] Spend time in the plant finding all the inputs and outputs used in code
 - [ ] Note the I/O's you don't understand.
+- [ ] Go through logic for AUTO mode
 
 
 
